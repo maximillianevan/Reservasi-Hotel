@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Reservation Hotel Room</title>
+</head>
+
+<body>
+    <h2>Reservation Hotel Room</h2>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend><strong>Personal Data</strong></legend>
+            <table cellpadding="4" cellspacing="4">
+                <tr>
+                    <td><strong>1. Name</strong></td>
+                    <td><input type="text" id="name" name="name" size="30" /></td>
+                </tr>
+                <tr>
+                    <td><strong>2. Gender</strong></td>
+                    <td><input type="text" id="gender" name="gender" size="30" /></td>
+                </tr>
+                <tr>
+                    <td><strong>3. Email Address</strong></td>
+                    <td><input type="text" id="email" name="email" size="30" /></td>
+                </tr>
+                <tr>
+                    <td><strong>4. Telp Number</strong></td>
+                    <td><input type="text" id="telp" name="telp" size="30" /></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+            <legend><strong>Reservation Room Form</strong></legend>
+            <table cellpadding="4" cellspacing="4">
+                <tr>
+                    <td><strong>1. Reservation Name</strong></td>
+                    <td><input type="text" id="reserv_name" name="reserv_name" size="30" /></td>
+                </tr>
+                <tr>
+                    <td><strong>2. Booking Date</strong></td>
+                    <td><input type="text" id="booking_date" name="booking_date" size="30" /></td>
+                </tr>
+                <tr>
+                    <td><strong>3. Room Type</strong></td>
+                    <td>
+                        <select id="room_type" name="room_type">
+                            <option>Deluxe</option>
+                            <option>Superior</option>
+                            <option>Standard</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>4. Bed Type</strong></td>
+                    <td>
+                        <select id="bed_type" name="bed_type">
+                            <option>Single Bed</option>
+                            <option>Double Bed</option>
+                            <option>King Size Bed</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>5. Breakfast</strong></td>
+                    <td>
+                        <input type="radio" id="with_breakfast" name="breakfast" value="with" /> With Breakfast
+                        <input type="radio" id="without_breakfast" name="breakfast" value="without" /> Without Breakfast
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+            <legend><strong>Payment</strong></legend>
+            <table cellpadding="4" cellspacing="4">
+                <tr>
+                    <td><strong>1. Check In Date</strong></td>
+                    <td><input type="text" id="checkin" name="checkin" size="30" /></td>
+                </tr>
+                <tr>
+                    <td><strong>2. Check Out Date</strong></td>
+                    <td><input type="text" id="checkout" name="checkout" size="30" /></td>
+                </tr>
+                <tr>
+                    <td><strong>3. Payment Method</strong></td>
+                    <td>
+                        <select id="payment" name="payment">
+                            <option>Cash</option>
+                            <option>Credit Card</option>
+                            <option>Debit Card</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br />
+        <input type="submit" value="Submit" />
+    </form>
+</body>
+
+</html>

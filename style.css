@@ -1,0 +1,116 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0a3d62, #3c6382);
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* === Page Container === */
+h2 {
+    text-align: center;
+    color: #fff;
+    margin-top: 30px;
+    font-size: 28px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+form {
+    background-color: #ffffff;
+    width: 80%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* === Fieldset Style === */
+fieldset {
+    border: 2px solid #1e3799;
+    border-radius: 10px;
+    padding: 15px 25px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    color: #1e3799;
+    font-size: 18px;
+    padding: 0 8px;
+}
+
+/* === Table Layout === */
+table {
+    width: 100%;
+}
+
+td {
+    padding: 10px 5px;
+    vertical-align: middle;
+}
+
+td:first-child {
+    width: 40%;
+    font-weight: bold;
+    color: #2f3542;
+}
+
+/* === Inputs, Selects, Radio === */
+input[type="text"],
+select {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus,
+select:focus {
+    border-color: #1e3799;
+    box-shadow: 0 0 5px rgba(30, 55, 153, 0.4);
+    outline: none;
+}
+
+/* === Radio Buttons === */
+input[type="radio"] {
+    margin-right: 6px;
+}
+
+/* === Submit Button === */
+input[type="submit"] {
+    display: block;
+    background-color: #1e3799;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin: 0 auto;
+}
+
+input[type="submit"]:hover {
+    background-color: #0c2461;
+    transform: scale(1.05);
+}
+
+/* === Responsive Design === */
+@media (max-width: 600px) {
+    form {
+        width: 90%;
+        padding: 20px;
+    }
+    td:first-child {
+        width: 100%;
+        display: block;
+        margin-bottom: 5px;
+    }
+    td:last-child {
+        width: 100%;
+        display: block;
+    }
+}
